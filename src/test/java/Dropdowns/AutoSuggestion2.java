@@ -31,7 +31,6 @@ public class AutoSuggestion2 {
                 break;
             }
         }
-
         driver.quit();
     }
 }
