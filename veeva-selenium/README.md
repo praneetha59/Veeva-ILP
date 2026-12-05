@@ -81,7 +81,7 @@ Legend: `[x]` completed, `[ ]` not started yet.
 - [ ] Annotations (`@Test`, `@BeforeMethod`, `@AfterMethod`, `@BeforeClass`, `@AfterClass`, `@BeforeSuite`, `@AfterSuite`)
 - [ ] Assertions (hard and soft)
 - [ ] `priority`, `enabled`, `dependsOnMethods`, `invocationCount`
-- [ ] Groups and `testng.xml`
+- [ ] Groups and `../Veeva-TestNG/testng.xml`
 - [ ] Parameters and `@DataProvider`
 - [ ] Parallel execution
 - [ ] Retry analyzer
