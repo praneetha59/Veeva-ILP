@@ -1,4 +1,4 @@
-package dataProvider;
+package parameterization;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
