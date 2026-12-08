@@ -52,5 +52,6 @@ public class ReusableExcelTest {
     @AfterMethod
     void close() {
         driver.quit();
+
     }
 }
