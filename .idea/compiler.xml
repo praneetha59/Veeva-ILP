@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="Veeva-TestNG" />
         <module name="Selenium-Automation-Journey" />
+        <module name="AutomationCapstone" />
       </profile>
     </annotationProcessing>
   </component>
